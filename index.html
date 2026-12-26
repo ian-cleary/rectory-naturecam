@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rectory Naturecam — wildlife on the trail camera at The Old Rectory</title>
-<meta name="description" content="Wildlife caught by the NatureSpy trail camera in the garden at The Old Rectory, Manton, 16 May – 2 July 2026, plus a second stint in November 2026.">
+<meta name="description" content="Wildlife caught by the NatureSpy trail camera in the garden at The Old Rectory, Manton, 16 May – 2 July 2026, a second stint in November 2026, and a winter stint 29 November – 25 December 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -118,6 +118,18 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
   .story{padding:22px 18px 10px}
   .band-dark{padding:28px 20px 32px}
 }
+.skip{position:absolute;left:-9999px;top:0;background:var(--ochre);color:var(--forest-deep);font-weight:800;padding:12px 18px;z-index:60}
+.skip:focus{left:12px;top:12px}
+.sitenav{position:sticky;top:0;z-index:40;background:var(--forest-deep);border-bottom:4px solid var(--ochre)}
+.sitenav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding-top:8px;padding-bottom:8px}
+.sitenav a{color:#f4efe4;text-decoration:none;font-weight:700;font-size:15px;padding:10px 12px;border-radius:4px}
+.sitenav a:hover,.sitenav a:focus{background:var(--forest-mid);color:var(--ochre)}
+.sitenav button{margin-left:auto;font:800 14px var(--sans);padding:10px 16px;border:2px solid var(--ochre);border-radius:4px;background:transparent;color:var(--ochre);cursor:pointer}
+.sitenav button:hover{background:var(--ochre);color:var(--forest-deep)}
+html.bigtext body{font-size:20px}
+html.bigtext .species .blurb,html.bigtext .story p,html.bigtext .about p{font-size:20px;line-height:1.65}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+@media(max-width:640px){.sitenav a{font-size:14px;padding:9px 8px}.sitenav button{margin-left:0}}
 #gate{position:fixed;inset:0;background:var(--forest-deep);z-index:50;display:flex;align-items:center;justify-content:center;padding:20px;overflow:hidden}
 #gate .topo{opacity:.24}
 #gate .card{position:relative;background:var(--paper);border:2px solid var(--forest);border-top:8px solid var(--ochre);border-radius:4px;max-width:480px;width:100%;padding:42px 34px;text-align:center;box-shadow:0 12px 40px rgba(0,0,0,.5)}
@@ -131,6 +143,7 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
 </style>
 </head>
 <body>
+<a class="skip" href="#visitors">Skip to the visitors</a>
 <div id="gate"><svg class="topo" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#d9a441" stroke-width="2.5"><path d="M-40 820 C 200 700, 420 840, 640 740 S 1000 620, 1240 720"/><path d="M-40 640 C 280 520, 520 660, 760 560 S 1080 440, 1240 540"/><path d="M-40 460 C 360 340, 640 480, 880 380 S 1160 260, 1240 360"/><path d="M-40 280 C 400 160, 700 300, 940 200 S 1180 80, 1240 180"/><path d="M-40 120 C 440 0, 760 140, 1000 40 S 1200 -80, 1240 20"/></g></svg><div class="card">
 <h1>Rectory Naturecam</h1>
 <p>Enter the password to look around.</p>
@@ -145,15 +158,19 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
 <div class="wrap" style="padding-bottom:90px">
 <p class="eyebrow">Field notes · Manton, North Lincolnshire · Est. 2026</p>
 <h1>Rectory Naturecam</h1>
-<p>Wildlife on the trail camera in the garden at The Old Rectory, Manton — 16 May to 2 July 2026, and a second stint in November 2026</p>
+<p>Wildlife on the trail camera in the garden at The Old Rectory, Manton — 16 May to 2 July 2026, a second stint in November, and a winter stint to Christmas Day</p>
 </div>
 <div class="hero-cap"><span class="fname">IMAG1733.JPG</span><span>Tawny owl facing the camera, staring straight down the lens — 19 Jun 2026, 22:12. The hero shot.</span></div></header>
-<main class="wrap">
+<nav class="sitenav" aria-label="On this page"><div class="wrap">
+<a href="#visitors">Visitors</a><a href="#regular">Regular</a><a href="#unusual">Unusual</a><a href="#about">About the camera</a><a href="#helping">Helping them</a><a href="#notes">Identification notes</a>
+<button id="bigtext" type="button" aria-pressed="false">Make text bigger</button>
+</div></nav>
+<main class="wrap" id="visitors">
 
 <div class="stats"><svg class="topo" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#1f3d2b" stroke-width="2"><path d="M-40 140 C 200 80, 420 150, 640 90 S 1000 40, 1240 110"/><path d="M-40 100 C 240 40, 480 110, 720 50 S 1060 10, 1240 70"/><path d="M-40 60 C 280 0, 540 70, 800 20 S 1100 -20, 1240 30"/><path d="M-40 170 C 300 120, 560 180, 820 130 S 1120 80, 1240 140"/></g></svg>
-<div class="stat"><b>2,953</b><span>files recorded</span></div>
-<div class="stat"><b>250</b><span>wildlife files</span></div>
-<div class="stat"><b>11</b><span>species</span></div>
+<div class="stat"><b>3,377</b><span>files recorded</span></div>
+<div class="stat"><b>257</b><span>wildlife files</span></div>
+<div class="stat"><b>12</b><span>species</span></div>
 <div class="stat"><b>26</b><span>video clips</span></div>
 </div>
 
@@ -176,6 +193,16 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
 <figure class="cam"><img src="images/owl-two.jpg" alt="Two owls on the lawn, a third in flight" loading="lazy"><figcaption><span class="fname">IMAG1558.JPG</span><span class="fdate">Two owls on the lawn, a third in flight — 17 Jun 2026, 23:37</span></figcaption></figure>
 <figure class="cam"><img src="images/owl-ground-two.jpg" alt="Two owls on the ground" loading="lazy"><figcaption><span class="fname">IMAG1567.JPG</span><span class="fdate">Two owls on the ground — 17 Jun 2026, 23:55</span></figcaption></figure>
 <figure class="cam"><img src="images/pheasant-roost.jpg" alt="Tawny owl on the lawn at night" loading="lazy"><figcaption><span class="fname">IMAG1576.JPG</span><span class="fdate">Tawny owl on the lawn — 18 Jun 2026, 00:25</span></figcaption></figure>
+</div>
+</section>
+
+<section class="story">
+<p class="kicker">Winter stint · 29 Nov – 25 Dec 2026</p>
+<h3>The squirrel finally showed up</h3>
+<p>The camera went back out for winter and recorded 424 more files to Christmas Day. The usual visitors and the household are filtered out of this update, as asked — what is flagged here is the unusual. Two things: the grey squirrel that never appeared all summer, climbing the left-hand tree on 30 November and again on 1 December; and the muntjac back at the right-hand hedge at dusk on 10 December. No owls, no fox, no roe deer this time.</p>
+<div class="frames">
+<figure class="cam"><img src="images/squirrel-tree.jpg" alt="Grey squirrel climbing the left-hand tree" loading="lazy"><figcaption><span class="fname">IMAG0088.JPG (winter stint)</span><span class="fdate">Grey squirrel on the trunk of the left-hand tree — 30 Nov 2026, 12:53</span></figcaption></figure>
+<figure class="cam"><img src="images/muntjac-hedge-dec.jpg" alt="Muntjac deer at the hedge in night infrared" loading="lazy"><figcaption><span class="fname">IMAG0181.JPG (winter stint)</span><span class="fdate">Muntjac at the right-hand hedge — 10 Dec 2026, 16:43</span></figcaption></figure>
 </div>
 </section>
 
@@ -299,14 +326,14 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
   <header>
     <span class="glyph"><svg viewBox="0 0 120 90" role="img" aria-label="muntjac deer"><g stroke="#22302a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M48 26 L44 12 M48 26 L56 14 M72 26 L76 12 M72 26 L64 14" fill="none"/><path d="M34 30 L26 14 L44 24 Z" fill="#c65d21"/><path d="M86 30 L94 14 L76 24 Z" fill="#c65d21"/><ellipse cx="60" cy="52" rx="24" ry="28" fill="#c65d21"/><circle cx="50" cy="48" r="3.5" fill="#22302a"/><circle cx="70" cy="48" r="3.5" fill="#22302a"/><ellipse cx="60" cy="66" rx="8" ry="6" fill="#e8cfa8"/></g></svg></span>
     <span class="sname"><span class="t">Muntjac deer</span> <i class="latin">Muntiacus reevesi</i></span>
-    <span class="count"><b>10</b> files · 5 days</span>
+    <span class="count"><b>13</b> files · 6 days</span>
   </header>
-  <p class="blurb">A small, reddish deer, probably muntjac — a non-native species, now widespread. Four visits: at dusk on 2 June, overnight on 16–17 June, and again on 25 and 29 June. On 17 June the household dog chased it off at 04:20, minutes after it was photographed by the willow.</p>
+  <p class="blurb">A small, reddish deer, probably muntjac — a non-native species, now widespread. Four visits: at dusk on 2 June, overnight on 16–17 June, and again on 25 and 29 June. On 17 June the household dog chased it off at 04:20, minutes after it was photographed by the willow. It came back in the winter stint: at the right-hand hedge in night infrared at dusk on 10 December 2026, slender legs and eye-shine, no dog markings — checked on the full-size frame.</p>
   
-  <p class="dates">Seen Tue 2 Jun – Mon 29 Jun.</p>
-  <div class="frames"><figure class="cam"><img src="images/muntjac-willow.jpg" alt="Muntjac by the willow, facing the camera — 17 Jun 2026, 04:19" loading="lazy"><figcaption><span class="fname">IMAG1504.JPG</span><span class="fdate">Muntjac by the willow, facing the camera — 17 Jun 2026, 04:19</span></figcaption><a class="correct" href="mailto:ian.cleary@gmail.com?subject=Naturecam%20correction%3A%20IMAG1504.JPG%20%28currently%20Muntjac%20deer%29&body=Clip%3A%20IMAG1504.JPG%0ACurrently%20shown%20as%3A%20Muntjac%20deer%0AI%20think%20this%20is%20actually%3A%20%0AWhat%20I%20noticed%3A%20%0A%0A%28Suggestions%20are%20checked%20before%20anything%20changes%20on%20the%20site.%29">Suggest a correction</a></figure><figure class="cam"><img src="images/muntjac-dusk.jpg" alt="Muntjac at dusk, heading for the willow — 2 Jun 2026, 19:49" loading="lazy"><figcaption><span class="fname">IMAG0616.JPG</span><span class="fdate">Muntjac at dusk, heading for the willow — 2 Jun 2026, 19:49</span></figcaption><a class="correct" href="mailto:ian.cleary@gmail.com?subject=Naturecam%20correction%3A%20IMAG0616.JPG%20%28currently%20Muntjac%20deer%29&body=Clip%3A%20IMAG0616.JPG%0ACurrently%20shown%20as%3A%20Muntjac%20deer%0AI%20think%20this%20is%20actually%3A%20%0AWhat%20I%20noticed%3A%20%0A%0A%28Suggestions%20are%20checked%20before%20anything%20changes%20on%20the%20site.%29">Suggest a correction</a></figure></div>
+  <p class="dates">Seen Tue 2 Jun – Thu 10 Dec.</p>
+  <div class="frames"><figure class="cam"><img src="images/muntjac-willow.jpg" alt="Muntjac by the willow, facing the camera — 17 Jun 2026, 04:19" loading="lazy"><figcaption><span class="fname">IMAG1504.JPG</span><span class="fdate">Muntjac by the willow, facing the camera — 17 Jun 2026, 04:19</span></figcaption><a class="correct" href="mailto:ian.cleary@gmail.com?subject=Naturecam%20correction%3A%20IMAG1504.JPG%20%28currently%20Muntjac%20deer%29&body=Clip%3A%20IMAG1504.JPG%0ACurrently%20shown%20as%3A%20Muntjac%20deer%0AI%20think%20this%20is%20actually%3A%20%0AWhat%20I%20noticed%3A%20%0A%0A%28Suggestions%20are%20checked%20before%20anything%20changes%20on%20the%20site.%29">Suggest a correction</a></figure><figure class="cam"><img src="images/muntjac-dusk.jpg" alt="Muntjac at dusk, heading for the willow — 2 Jun 2026, 19:49" loading="lazy"><figcaption><span class="fname">IMAG0616.JPG</span><span class="fdate">Muntjac at dusk, heading for the willow — 2 Jun 2026, 19:49</span></figcaption><a class="correct" href="mailto:ian.cleary@gmail.com?subject=Naturecam%20correction%3A%20IMAG0616.JPG%20%28currently%20Muntjac%20deer%29&body=Clip%3A%20IMAG0616.JPG%0ACurrently%20shown%20as%3A%20Muntjac%20deer%0AI%20think%20this%20is%20actually%3A%20%0AWhat%20I%20noticed%3A%20%0A%0A%28Suggestions%20are%20checked%20before%20anything%20changes%20on%20the%20site.%29">Suggest a correction</a></figure><figure class="cam"><img src="images/muntjac-hedge-dec.jpg" alt="Muntjac at the right-hand hedge — 10 Dec 2026, 16:43" loading="lazy"><figcaption><span class="fname">IMAG0181.JPG (winter stint)</span><span class="fdate">Muntjac at the right-hand hedge — 10 Dec 2026, 16:43</span></figcaption><a class="correct" href="mailto:ian.cleary@gmail.com?subject=Naturecam%20correction%3A%20IMAG0181.JPG%20%28winter%20stint%29%20%28currently%20Muntjac%20deer%29&body=Clip%3A%20IMAG0181.JPG%20%28winter%20stint%29%0ACurrently%20shown%20as%3A%20Muntjac%20deer%0AI%20think%20this%20is%20actually%3A%20%0AWhat%20I%20noticed%3A%20%0A%0A%28Suggestions%20are%20checked%20before%20anything%20changes%20on%20the%20site.%29">Suggest a correction</a></figure></div>
   
-  <details><summary>Visit log (10 files)</summary><ul class="log"><li><b>Tue 2 Jun</b> — IMAG0616.JPG 19:49:34, IMAG0617.JPG 19:49:34</li><li><b>Tue 16 Jun</b> — IMAG1501.JPG 20:51:08, IMAG1502.JPG 20:51:08</li><li><b>Wed 17 Jun</b> — IMAG1504.JPG 04:19:18, IMAG1505.JPG 04:19:18</li><li><b>Thu 25 Jun</b> — IMAG2089.JPG 23:21:32, IMAG2090.JPG 23:21:32</li><li><b>Mon 29 Jun</b> — IMAG2383.JPG 05:07:48, IMAG2384.JPG 05:07:49</li></ul>
+  <details><summary>Visit log (13 files)</summary><ul class="log"><li><b>Tue 2 Jun</b> — IMAG0616.JPG 19:49:34, IMAG0617.JPG 19:49:34</li><li><b>Tue 16 Jun</b> — IMAG1501.JPG 20:51:08, IMAG1502.JPG 20:51:08</li><li><b>Wed 17 Jun</b> — IMAG1504.JPG 04:19:18, IMAG1505.JPG 04:19:18</li><li><b>Thu 25 Jun</b> — IMAG2089.JPG 23:21:32, IMAG2090.JPG 23:21:32</li><li><b>Mon 29 Jun</b> — IMAG2383.JPG 05:07:48, IMAG2384.JPG 05:07:49</li><li><b>Thu 10 Dec</b> — IMAG0181.JPG 16:43, IMAG0182.JPG 16:43, IMAG0183.MP4 16:43</li></ul>
   <p class="note">A frame showing two visitors counts for both — six frames show a woodpigeon with something else.</p></details>
 </article>
 <article class="species" data-search="roe deer capreolus capreolus roe deer doe unusual" style="--plate:#c99a4b">
@@ -337,16 +364,30 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
   <details><summary>Visit log (2 files)</summary><ul class="log"><li><b>Thu 4 Jun</b> — IMAG0670.JPG 01:32:19, IMAG0671.JPG 01:32:19</li></ul>
   <p class="note">A frame showing two visitors counts for both — six frames show a woodpigeon with something else.</p></details>
 </article>
+<article class="species" data-search="grey squirrel sciurus carolinensis  unusual" style="--plate:#9a8a62">
+  <header>
+    <span class="glyph"><svg viewBox="0 0 120 90" role="img" aria-label="small bird"><g stroke="#22302a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><ellipse cx="58" cy="56" rx="24" ry="17" fill="#9a8a62"/><circle cx="80" cy="42" r="11" fill="#9a8a62"/><circle cx="84" cy="38" r="2.5" fill="#22302a"/><path d="M90 42 l8 3 -8 3 Z" fill="#c65d21"/><path d="M40 58 q-10 5 -14 12" fill="none"/><path d="M52 70 l-3 9 M62 72 l-2 9" fill="none"/></g></svg></span>
+    <span class="sname"><span class="t">Grey squirrel</span> <i class="latin">Sciurus carolinensis</i></span>
+    <span class="count"><b>4</b> files · 2 days</span>
+  </header>
+  <p class="blurb">The visitor that never showed in the summer finally turned up in winter. Climbing the left-hand tree at lunchtime on 30 November 2026, tail up the trunk, and again at the edge of frame on 1 December. Four files, two days — the first squirrel on this camera.</p>
+  <p class="caveat">⚠ Partly hidden by the trunk in every frame; identification from the grey body and bushy tail, checked on full-size frames.</p>
+  <p class="dates">Seen Mon 30 Nov – Tue 1 Dec.</p>
+  <div class="frames"><figure class="cam"><img src="images/squirrel-tree.jpg" alt="Grey squirrel climbing the left-hand tree, grey body against the trunk — 30 Nov 2026, 12:53" loading="lazy"><figcaption><span class="fname">IMAG0088.JPG (winter stint)</span><span class="fdate">Grey squirrel climbing the left-hand tree, grey body against the trunk — 30 Nov 2026, 12:53</span></figcaption><a class="correct" href="mailto:ian.cleary@gmail.com?subject=Naturecam%20correction%3A%20IMAG0088.JPG%20%28winter%20stint%29%20%28currently%20Grey%20squirrel%29&body=Clip%3A%20IMAG0088.JPG%20%28winter%20stint%29%0ACurrently%20shown%20as%3A%20Grey%20squirrel%0AI%20think%20this%20is%20actually%3A%20%0AWhat%20I%20noticed%3A%20%0A%0A%28Suggestions%20are%20checked%20before%20anything%20changes%20on%20the%20site.%29">Suggest a correction</a></figure></div>
+  
+  <details><summary>Visit log (4 files)</summary><ul class="log"><li><b>Mon 30 Nov</b> — IMAG0088.JPG 12:53, IMAG0089.JPG 12:53</li><li><b>Tue 1 Dec</b> — IMAG0106.JPG 13:34, IMAG0107.JPG 13:34</li></ul>
+  <p class="note">A frame showing two visitors counts for both — six frames show a woodpigeon with something else.</p></details>
+</article>
 </div>
 
-<section class="about">
+<section class="about" id="about">
 <h2>About the camera</h2>
 <p>The camera is a NatureSpy trail camera, nicknamed “NatureBinky”, watching the lawn, the willow and the gate at The Old Rectory, Manton. It ran from 16 May to 2 July 2026 — 48 days, 2,775 files. It fires in bursts of two, so one visit usually means two files.</p>
 <p>Half the triggers were empty — mostly cars passing on the road (219 files show a vehicle and nothing else). The worst run was the morning of 2 July: about 145 empty frames in a row, 08:21–09:54. Videos were far noisier than photos — 67.9% of them empty, against 42.3% of photos.</p>
-<p>No squirrel appeared at all in the 48 days, despite being an expected regular. The household — people, the dog and the cats — were caught often, but they are not shown here: this site is wildlife only.</p>
+<p>No squirrel appeared at all in the 48 summer days, despite being an expected regular — it finally showed up in the winter stint (29 November to 25 December 2026, 424 files), along with a returning muntjac. The winter regulars and household captures are filtered out of this site; only the unusual winter visitors are flagged. The household — people, the dog and the cats — were caught often, but they are not shown here: this site is wildlife only.</p>
 </section>
 
-<section class="tips">
+<section class="tips" id="helping">
 <h2>Helping the visitors</h2>
 <ul>
 <li><b>Owl</b> (protected under the Wildlife and Countryside Act 1981): the garden already works for it. The one thing that genuinely helps is <b>no rodenticides</b> — poisoned prey kills owls. Keep the big tree and the willow it perches in.</li>
@@ -355,7 +396,7 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
 </ul>
 </section>
 
-<section class="caveats">
+<section class="caveats" id="notes">
 <h2>Identification notes — read honestly</h2>
 <ul>
 <li>The owl species is unconfirmed: the early frames read as barn owl, the later ones as tawny. Tawny is the likelier garden owl.</li>
@@ -373,7 +414,7 @@ footer.site p:last-child{margin:0;font:800 12px/1.5 var(--sans);letter-spacing:.
 
 </main>
 <footer class="site"><svg class="topo" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#d9a441" stroke-width="2"><path d="M-40 200 C 200 130, 420 210, 640 140 S 1000 70, 1240 150"/><path d="M-40 150 C 240 80, 480 160, 720 90 S 1060 30, 1240 100"/><path d="M-40 100 C 280 30, 540 110, 800 50 S 1100 -10, 1240 50"/><path d="M-40 230 C 300 180, 560 240, 820 190 S 1120 130, 1240 190"/></g></svg><div class="wrap">
-<p>Rendered from the classification of all 2,775 files (16 May – 2 July 2026). Photographs are trail-camera frames, cropped to the animal and resized; the camera’s own date stamp is replaced by the caption bar under each frame. Video clips are hosted on Cloudflare R2 and open in a new tab. Household captures are not shown.</p>
+<p>Rendered from the classification of all 3,377 files (16 May – 2 July 2026, November 2026, and the winter stint 29 November – 25 December 2026; winter regulars and household filtered out, unusual visitors flagged). Photographs are trail-camera frames, cropped to the animal and resized; the camera’s own date stamp is replaced by the caption bar under each frame. Video clips are hosted on Cloudflare R2 and open in a new tab. Household captures are not shown.</p>
 <p>Rectory Naturecam · The Old Rectory, Manton</p>
 </div></footer>
 </div>
@@ -441,6 +482,18 @@ function apply(){
   }
 }
 q.addEventListener('input', apply);
+const bigBtn = document.getElementById('bigtext');
+if (localStorage.getItem('naturecam-bigtext') === '1') {
+  document.documentElement.classList.add('bigtext');
+  bigBtn.textContent = 'Make text smaller';
+  bigBtn.setAttribute('aria-pressed', 'true');
+}
+bigBtn.addEventListener('click', () => {
+  const on = document.documentElement.classList.toggle('bigtext');
+  bigBtn.textContent = on ? 'Make text smaller' : 'Make text bigger';
+  bigBtn.setAttribute('aria-pressed', String(on));
+  localStorage.setItem('naturecam-bigtext', on ? '1' : '0');
+});
 fbtns.forEach(b => b.addEventListener('click', () => {
   fbtns.forEach(x => x.classList.remove('on'));
   b.classList.add('on');
