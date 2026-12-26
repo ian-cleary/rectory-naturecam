@@ -248,6 +248,34 @@ html.bigtext .species .blurb,html.bigtext .story p,html.bigtext .about p{font-si
   .bar-row{font-size:12.5px}
 }
 
+/* Calm pass 26 Dec 2026: peaceful, no orphans, no incongruity.
+   Softer contrasts, one card style everywhere, text kept together. */
+p,li{orphans:3;widows:3;text-wrap:pretty}
+h1,h2,h3,h4{text-wrap:balance;break-after:avoid}
+.cam,.latest-card,.chart,.species,.story{break-inside:avoid}
+figcaption{break-before:avoid}
+body{background-size:1080px}
+header.mast{border-bottom:3px solid var(--ochre)}
+header.mast .eyebrow{transform:none;border-width:1px}
+header.mast .hero-shade{opacity:.92}
+.stats{background:var(--wood);border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline)}
+.stat + .stat{border-left:1px solid var(--hairline)}
+.story{background:var(--forest-mid);border-top:3px solid var(--ochre);box-shadow:none}
+.story .kicker{transform:none;border-width:1px}
+.species,.latest-card,.chart{border:1px solid var(--hairline);border-top:3px solid var(--ochre);border-radius:6px}
+.species>header{background:var(--forest-mid)}
+.cam{border:1px solid var(--hairline);border-radius:6px}
+.cam figcaption{background:var(--forest-mid)}
+.searchbox input{border:1.5px solid var(--forest-mid);border-radius:6px}
+.filters button{border-width:1.5px;border-radius:6px}
+.sitenav{background:#1d3527;border-bottom:2px solid var(--ochre)}
+.sitenav button{border-width:1px;border-radius:6px}
+.band-dark{background:var(--forest-mid);border-top:3px solid var(--ochre);border-bottom:3px solid var(--ochre)}
+footer.site{background:#1d3527;border-top:3px solid var(--ochre)}
+#gate .card{border:1px solid var(--hairline);border-top:3px solid var(--ochre);border-radius:6px}
+.bar-track{border-radius:3px}
+.bar-fill{border-radius:3px}
+
 </style>
 </head>
 <body>
