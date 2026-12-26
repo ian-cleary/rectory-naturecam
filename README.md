@@ -9,17 +9,19 @@ Live site: https://ian-cleary.github.io/rectory-naturecam/
 
 - `index.html` — the whole site: searchable species catalogue, the "big night"
   of 17–18 June, about the camera, and tips for helping the visitors.
-- `images/` — 22 trail-camera frames, cropped to the animal and resized.
+- `images/` — 24 trail-camera frames, cropped to the animal and resized.
 - `build_site.py` — the generator. The site renders from the classification
   database at `~/workspace/goals/garden-nature-camera-photo-analysis-100heltc/hidden_files/classifications.csv`
-  (2,775 files). Re-run it to rebuild `index.html` after any re-classification.
+  (3,377 files). Re-run it to rebuild `index.html` after any re-classification.
 
 ## The numbers
 
-2,775 files recorded; 250 wildlife files; 12 species; 27 video clips.
+3,377 files recorded; 257 wildlife files shown; 12 species; 26 video clips.
+Winter stint (424 files, 29 Nov–25 Dec 2026): unusual visitors flagged
+(grey squirrel — first on this camera — and a returning muntjac);
+usual visitors and household filtered out of the site update.
 Regular visitors: woodpigeon, blackbird, pheasant, magpie, carrion crow,
-song thrush, small bird (unidentified). Unusual visitors: owl, hedgehog,
-muntjac deer, roe deer, red fox.
+song thrush, small bird (unidentified). Unusual visitors: owl, muntjac deer, roe deer, red fox, grey squirrel.
 
 Household captures (people, the dog, the cats) are not shown. Two
 identifications from the first pass did not survive a full viewing and are
