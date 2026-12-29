@@ -276,6 +276,23 @@ footer.site{background:#1d3527;border-top:3px solid var(--ochre)}
 .bar-track{border-radius:3px}
 .bar-fill{border-radius:3px}
 
+
+/* Phone-width pass 29 Dec 2026 */
+html,body{overflow-x:clip}
+@media(max-width:640px){
+.sitenav .wrap{flex-wrap:nowrap;gap:8px}
+.subtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;min-width:0}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs button{flex:0 0 auto;white-space:nowrap}
+.sitenav #bigtext{flex:0 0 auto}
+.stat{flex:1 1 40%}
+.stat:nth-child(3){border-left:none}
+.searchbox input{font-size:16px}
+.bar-row{grid-template-columns:minmax(0,104px) 1fr 52px}
+.bar-label{overflow-wrap:anywhere}
+.species details summary{padding:10px 0;min-height:44px}
+.cam .correct{padding:12px}
+}
 </style>
 </head>
 <body>
